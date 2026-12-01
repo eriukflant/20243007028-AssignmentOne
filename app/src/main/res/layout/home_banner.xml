@@ -4,7 +4,9 @@
     android:layout_height="0dp"
     android:layout_weight="1">
 
-    <ImageView style="@style/HomePhoto" />
+    <ImageView
+        style="@style/HomePhoto"
+        android:contentDescription="@null" />
 
     <TextView
         android:layout_width="match_parent"
