@@ -11,6 +11,8 @@
         <LinearLayout style="@style/HomeTile">
             <ImageButton
                 android:id="@+id/facilitiesButton"
+                android:tag="0"
+                android:onClick="openTopic"
                 style="@style/HomeButton"
                 android:contentDescription="@string/facilities"
                 android:src="@drawable/img_btn_facilities" />
@@ -23,6 +25,8 @@
         <LinearLayout style="@style/HomeTile">
             <ImageButton
                 android:id="@+id/eventsButton"
+                android:tag="1"
+                android:onClick="openTopic"
                 style="@style/HomeButton"
                 android:contentDescription="@string/events"
                 android:src="@drawable/img_btn_events" />
@@ -35,6 +39,8 @@
         <LinearLayout style="@style/HomeTile">
             <ImageButton
                 android:id="@+id/clubsButton"
+                android:tag="2"
+                android:onClick="openTopic"
                 style="@style/HomeButton"
                 android:contentDescription="@string/clubs"
                 android:src="@drawable/img_btn_clubs" />
@@ -47,6 +53,8 @@
         <LinearLayout style="@style/HomeTile">
             <ImageButton
                 android:id="@+id/supportButton"
+                android:tag="3"
+                android:onClick="openTopic"
                 style="@style/HomeButton"
                 android:contentDescription="@string/support"
                 android:src="@drawable/img_btn_support" />
