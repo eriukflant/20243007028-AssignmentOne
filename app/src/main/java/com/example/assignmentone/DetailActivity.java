@@ -30,7 +30,7 @@ public class DetailActivity extends CampusActivity {
         name.setText(names[index]);
         title.setText(titles[index]);
         body.setText(descriptions[index]);
-        // The supplied image array stores drawable names as text.
+        // Image names in arrays.xml have spaces around them.
         int drawableId = resources.getIdentifier(imageNames[index].trim(), "drawable", getPackageName());
         icon.setImageResource(drawableId);
     }

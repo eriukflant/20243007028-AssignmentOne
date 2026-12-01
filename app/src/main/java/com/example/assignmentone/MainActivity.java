@@ -16,7 +16,7 @@ public class MainActivity extends CampusActivity {
     public void openTopic(View button) {
         Toast.makeText(this, getString(R.string.topic_clicked, button.getContentDescription()),
                 Toast.LENGTH_SHORT).show();
-        // Both layouts use the same index into the topic arrays.
+        // The button tag is the topic's position in arrays.xml.
         int topic = Integer.parseInt(button.getTag().toString());
         Intent detail = new Intent(this, DetailActivity.class);
         detail.putExtra(DetailActivity.EXTRA_TOPIC_INDEX, topic);
