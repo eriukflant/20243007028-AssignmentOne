@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/home_banner" />
+
+    <LinearLayout style="@style/HomeRow">
+        <LinearLayout style="@style/HomeTile">
+            <ImageButton
+                android:id="@+id/facilitiesButton"
+                style="@style/HomeButton"
+                android:contentDescription="@string/facilities"
+                android:src="@drawable/img_btn_facilities" />
+
+            <TextView
+                style="@style/HomeLabel"
+                android:text="@string/facilities" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/HomeTile">
+            <ImageButton
+                android:id="@+id/eventsButton"
+                style="@style/HomeButton"
+                android:contentDescription="@string/events"
+                android:src="@drawable/img_btn_events" />
+
+            <TextView
+                style="@style/HomeLabel"
+                android:text="@string/events" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/HomeTile">
+            <ImageButton
+                android:id="@+id/clubsButton"
+                style="@style/HomeButton"
+                android:contentDescription="@string/clubs"
+                android:src="@drawable/img_btn_clubs" />
+
+            <TextView
+                style="@style/HomeLabel"
+                android:text="@string/clubs" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/HomeTile">
+            <ImageButton
+                android:id="@+id/supportButton"
+                style="@style/HomeButton"
+                android:contentDescription="@string/support"
+                android:src="@drawable/img_btn_support" />
+
+            <TextView
+                style="@style/HomeLabel"
+                android:text="@string/support" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
